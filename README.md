@@ -18,13 +18,13 @@ An AI-powered mock interview simulator designed to help users prepare for techni
 **Frontend:**
 - React.js (built with Vite for lightning-fast performance)
 - JavaScript (ES6+)
-- Oxlint (for code quality and linting)
+  
 
 **Backend:**
 - Node.js
 - Express.js
-- *[Add your database or AI model API here, e.g., Gemini API / OpenAI API]*
-
+- Gemini API 
+- Mongo DB 
 ---
 
 ## 📂 Project Structure
