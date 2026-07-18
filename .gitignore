@@ -1,0 +1,14 @@
+# Ignore node_modules in both frontend and backend
+**/node_modules/
+
+# Ignore environment variables / secrets
+**/.env
+**/.env.local
+
+# Ignore production builds
+**/build/
+**/dist/
+
+# OS specific files
+.DS_Store
+Thumbs.db
