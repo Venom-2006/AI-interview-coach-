@@ -19,7 +19,7 @@ const Register = () => {
     setError("");
 
     try {
-      const response = await axios.post("http://localhost:5000/api/users/register", formData);
+      const response = await axios.post("https://ai-interview-coach-vlvy.onrender.com/api/users/register", formData);
       if (response.data.success) {
         
         localStorage.setItem("userinfo", JSON.stringify(response.data.data));  

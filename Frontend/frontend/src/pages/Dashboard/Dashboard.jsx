@@ -21,7 +21,7 @@ const Dashboard = () => {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:5000/api/interviews/generate",
+        "https://ai-interview-coach-vlvy.onrender.com/api/interviews/generate",
         { role },
         {
           headers: {

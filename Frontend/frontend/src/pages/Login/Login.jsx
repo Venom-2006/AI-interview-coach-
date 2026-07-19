@@ -25,7 +25,7 @@ const Login = () => {
         setError("");
         setLoading(true);
         try{
-         const response = await axios.post("http://localhost:5000/api/users/login",formData);
+         const response = await axios.post("https://ai-interview-coach-vlvy.onrender.com/api/users/login",formData);
          if(response.data.success){
             localStorage.setItem("userinfo",JSON.stringify(response.data.data));
             navigate("/dashboard");

@@ -27,7 +27,7 @@ const Interview = () => {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:5000/api/interviews/evaluate",
+        "https://ai-interview-coach-vlvy.onrender.com/api/interviews/evaluate",
         {
           interviewId: interviewData.interviewId,
           questionId: questions[currentQuestion]._id,
